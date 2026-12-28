@@ -192,3 +192,5 @@ E5.3
  6. https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html
  7. https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
  8. https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html
+
+Был использован ИИ для проверки орфографии, встроенные в поиск Google AI для нахождение подходящих источников.
